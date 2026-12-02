@@ -393,10 +393,11 @@ export default function TutorLandingPage() {
                     <div className="mt-12 space-y-3">
                         {faqs.map(([question, answer], index) => (
                             <div key={question} className="overflow-hidden rounded-2xl border border-blue-100 bg-white shadow-sm">
-                                <button onClick={() => setOpenFaq(openFaq === index ? -1 : index)} className="flex w-full items-center justify-between gap-4 px-5 py-5 text-left text-sm font-extrabold text-slate-950 sm:px-6">
+                                <button onClick={() => setOpenFaq(openFaq === index ? -1 : index)} aria-expanded={openFaq === index} className="flex w-full items-center justify-between gap-4 px-5 py-5 text-left text-sm font-extrabold text-slate-950 sm:px-6">
                                     {question}<ChevronDown className={`h-5 w-5 shrink-0 text-violet-600 transition-transform ${openFaq === index ? "rotate-180" : ""}`} />
                                 </button>
-                                {openFaq === index && <motion.p initial={{ opacity: 0, height: 0 }} animate={{ opacity: 1, height: "auto" }} className="px-5 pb-5 text-sm leading-6 text-slate-600 sm:px-6">{answer}</motion.p>}
+                                {/* Always rendered (just hidden) so search engines can read every answer. */}
+                                <p hidden={openFaq !== index} className="px-5 pb-5 text-sm leading-6 text-slate-600 sm:px-6">{answer}</p>
                             </div>
                         ))}
                     </div>

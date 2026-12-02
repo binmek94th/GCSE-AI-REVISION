@@ -29,6 +29,7 @@ import {
 import { useRouter } from 'next/navigation';
 import CookieSettingsButton from '@/app/components/analytics/CookieSettingsButton';
 import JsonLd, { faqSchema } from '@/app/components/seo/JsonLd';
+import { SITE_URL } from '@/lib/seo';
 
 function HomePage() {
     const router = useRouter();
@@ -157,8 +158,18 @@ function HomePage() {
                         '@context': 'https://schema.org',
                         '@type': 'SoftwareApplication',
                         name: 'StudyCedo',
+                        url: SITE_URL,
                         applicationCategory: 'EducationalApplication',
                         operatingSystem: 'Web',
+                        inLanguage: 'en-GB',
+                        audience: { '@type': 'EducationalAudience', educationalRole: 'student', audienceType: 'GCSE and A-Level students in the UK' },
+                        featureList: [
+                            'Personalised AI study plans built around your exam date and weak topics',
+                            'Exam-focused revision notes',
+                            'Quizzes and mock exams',
+                            'AI tutor',
+                            'Progress tracking',
+                        ],
                         description: 'AI revision platform for GCSE and A-Level students with personalised study plans, quizzes, mock exams and an AI tutor.',
                         offers: [
                             { '@type': 'Offer', name: 'Free study plan', price: '0', priceCurrency: 'GBP' },
@@ -931,6 +942,7 @@ function HomePage() {
                             >
                                 <button
                                     onClick={() => setOpenFaq(openFaq === i ? null : i)}
+                                    aria-expanded={openFaq === i}
                                     className="w-full px-4 cursor-pointer sm:px-6 py-4 sm:py-5 flex justify-between items-center text-left hover:bg-gray-50 transition-colors gap-3"
                                 >
                                     <span className="font-semibold text-gray-900 text-sm sm:text-base">{faq.q}</span>
@@ -940,11 +952,10 @@ function HomePage() {
                                         }`}
                                     />
                                 </button>
-                                {openFaq === i && (
-                                    <div className="px-4 sm:px-6 pb-4 sm:pb-5 text-gray-600 text-xs sm:text-sm leading-relaxed">
-                                        {faq.a}
-                                    </div>
-                                )}
+                                {/* Always rendered (just hidden) so search engines can read every answer. */}
+                                <div hidden={openFaq !== i} className="px-4 sm:px-6 pb-4 sm:pb-5 text-gray-600 text-xs sm:text-sm leading-relaxed">
+                                    {faq.a}
+                                </div>
                             </div>
                         ))}
                     </div>

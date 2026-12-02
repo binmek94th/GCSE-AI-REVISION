@@ -21,10 +21,10 @@ const PrivacyPolicyPage = () => {
         dpoName: "To be appointed",
         icoNumber: "Pending registration",
         hostingProvider: "Firebase/Google Cloud Platform",
-        aiProvider: "OpenAI",
+        aiProvider: "OpenAI and Anthropic",
         analyticsProvider: "Google Analytics",
-        emailProvider: "To be determined",
-        supportTool: "To be determined"
+        emailProvider: "Brevo",
+        supportTool: "Anthropic (in-app AI support assistant)"
     };
 
     return (
@@ -806,13 +806,13 @@ const PrivacyPolicyPage = () => {
                                     <td className="border border-slate-300 p-3">{companyDetails.emailProvider}</td>
                                     <td className="border border-slate-300 p-3">Email/SMS</td>
                                     <td className="border border-slate-300 p-3">Name, email, phone</td>
-                                    <td className="border border-slate-300 p-3">TBD</td>
+                                    <td className="border border-slate-300 p-3">EU (France)</td>
                                 </tr>
                                 <tr className="bg-slate-50">
                                     <td className="border border-slate-300 p-3">{companyDetails.supportTool}</td>
                                     <td className="border border-slate-300 p-3">Support</td>
                                     <td className="border border-slate-300 p-3">Name, email, messages</td>
-                                    <td className="border border-slate-300 p-3">TBD</td>
+                                    <td className="border border-slate-300 p-3">US (adequate safeguards)</td>
                                 </tr>
                                 </tbody>
                             </table>

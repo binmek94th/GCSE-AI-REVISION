@@ -65,7 +65,7 @@ export const viewport: Viewport = {
 const siteSchema = [
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
+    "@type": ["Organization", "EducationalOrganization"],
     "@id": `${SITE_URL}/#organization`,
     name: "StudyCedo",
     legalName: "StudyCedo Ltd",

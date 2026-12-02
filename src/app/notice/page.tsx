@@ -196,7 +196,7 @@ const DisclaimersPage = () => {
                         </h2>
                         <div className="pl-11 space-y-3 text-slate-700 leading-relaxed">
                             <p>
-                                StudyCedo offers two main purchase options with different access terms:
+                                StudyCedo is available as a free plan and as a paid Pro subscription:
                             </p>
 
                             <div className="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-lg p-5 mt-4 border border-blue-200">
@@ -204,19 +204,19 @@ const DisclaimersPage = () => {
                                     <svg className="w-5 h-5 mr-2 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
                                     </svg>
-                                    Subject Packs (One-Time Purchase)
+                                    Pro Subscription (Monthly or Annual)
                                 </h3>
                                 <p className="text-sm text-slate-700 mb-2">
-                                    A <strong>one-time payment</strong> that provides <strong>ongoing digital access</strong> to all content for that specific subject, including:
+                                    A <strong>recurring subscription</strong> (billed monthly or yearly) that provides access to StudyCedo&#39;s premium features across supported subjects, including:
                                 </p>
                                 <ul className="list-disc pl-6 text-sm text-slate-700 space-y-1">
                                     <li>Study materials and revision notes</li>
-                                    <li>Practice questions and quizzes</li>
-                                    <li>Predicted exam questions</li>
-                                    <li>Progress tracking for that subject</li>
+                                    <li>Practice questions, quizzes and mock exams</li>
+                                    <li>Personalised study plans and progress tracking</li>
+                                    <li>AI tutor support</li>
                                 </ul>
                                 <p className="text-xs text-slate-600 mt-3 italic">
-                                    Access continues as long as your account remains active and subject to our Terms of Service.
+                                    Access continues while your subscription is active and subject to our Terms of Service. Subscriptions renew automatically unless cancelled.
                                 </p>
                             </div>
 
@@ -262,7 +262,7 @@ const DisclaimersPage = () => {
                                 <li>Applies to first-time customers only (one refund per user)</li>
                                 <li>Account must not show signs of abuse or policy violations</li>
                                 <li>Excessive content downloads prior to refund request may disqualify eligibility</li>
-                                <li>Season Pass refunds are prorated based on time remaining in the season</li>
+                                <li>Cancelling a subscription stops future renewals; see our <Link href="/terms#refunds" className="text-blue-600 hover:underline">Terms of Service</Link> for how refunds apply to the current billing period</li>
                             </ul>
 
                             <h3 className="font-semibold text-slate-900 mt-6">Exclusions</h3>
