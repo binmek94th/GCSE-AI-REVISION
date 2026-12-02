@@ -1082,6 +1082,7 @@ function HomePage() {
                             <ul className="space-y-2 sm:space-y-3 text-xs sm:text-sm">
                                 {[
                                     { label: 'Pricing', href: '/subscribe' },
+                                    { label: 'Free Biology Sample', href: '/free-sample/biology' },
                                     { label: 'For Tutors', href: '/tutors' },
                                     { label: 'Contact', href: '/support' },
                                     { label: 'Cookies', href: '/cookies' },

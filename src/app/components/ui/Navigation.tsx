@@ -32,6 +32,7 @@ export function Navigation({ currentPage }: NavigationProps) {
 
     const navLinks = [
         { label: 'Free Planner', href: '/onboarding' },
+        { label: 'Free Sample', href: '/free-sample/biology' },
         { label: 'Subjects', href: '/subjects' },
         { label: 'Support', href: '/support' },
         { label: 'Plan', href: '/subscribe' },
@@ -55,7 +56,7 @@ export function Navigation({ currentPage }: NavigationProps) {
 
     const pathname = usePathname();
 
-    const showNavigation = ["/auth/login", "/auth/register", "/oauth-callback/login", "/oauth-callback/register", '/onboarding', "/subjects", "/subscribe", "/support", "/"].includes(pathname);
+    const showNavigation = ["/auth/login", "/auth/register", "/oauth-callback/login", "/oauth-callback/register", '/onboarding', "/subjects", "/subscribe", "/support", "/"].includes(pathname) || pathname.startsWith("/free-sample");
 
     if (!showNavigation) return null;
 
