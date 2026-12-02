@@ -200,7 +200,7 @@ const PrivacyPolicyPage = () => {
                             <div>
                                 <h3 className="text-lg font-semibold text-slate-900 mb-2">E. Purchase & Payment Data</h3>
                                 <ul className="list-disc pl-6 space-y-1 text-slate-700 text-sm">
-                                    <li>Products purchased (Subject Packs, Season Pass)</li>
+                                    <li>Subscription plan purchased (Pro Monthly or Pro Annual), plan status, renewal and cancellation dates</li>
                                     <li>Transaction amount, date, currency</li>
                                     <li>Payment processing via Stripe (we don&#39;t store full card numbers)</li>
                                     <li>Billing address for VAT compliance</li>
@@ -271,7 +271,7 @@ const PrivacyPolicyPage = () => {
                                     <li>Create and manage your account</li>
                                     <li>Generate personalized study schedules</li>
                                     <li>Calculate Readiness Scores and identify weak topics</li>
-                                    <li>Deliver Subject Pack content</li>
+                                    <li>Provide access to your subscription features and content</li>
                                     <li>Enable AI Tutor functionality</li>
                                     <li>Process purchases and manage subscriptions</li>
                                 </ul>
